@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "网页长截图",
+  "version": "1.0.0",
+  "description": "对当前网页进行完整长截图，或框选一个纵向区域后生成长截图。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "offscreen"
+  ],
+  "action": {
+    "default_title": "网页长截图",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "service_worker.js"
+  }
+}

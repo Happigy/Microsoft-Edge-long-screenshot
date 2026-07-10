@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>网页长截图</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="popup">
+    <h1>网页长截图</h1>
+    <p class="description">将当前网页按一屏一屏的方式截取，并自动拼接为 PNG。</p>
+
+    <button id="fullPageButton" class="primary-button" type="button">
+      截取当前页面长截图
+    </button>
+
+    <button id="regionButton" class="secondary-button" type="button">
+      选择区域进行长截图
+    </button>
+
+    <p class="hint">区域模式：返回网页后拖动鼠标；拖到顶部或底部边缘可自动滚动，按 Esc 取消。</p>
+
+    <section class="status-panel" aria-live="polite">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span id="statusText">准备截图</span>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
